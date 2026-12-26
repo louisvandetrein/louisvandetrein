@@ -1,221 +1,247 @@
-CSS
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+/* =========================================
+   Kleurenpalet & Globale Instellingen
+   (Black and Gold Elegance)
+   ========================================= */
+:root {
+  --bg-page: #F2F2F2;         /* Zacht lichtgrijs (afgeleid van #E5E5E5) */
+  --bg-card: #FFFFFF;         /* Witte kaarten */
+  --color-navy: #14213D;      /* Diep marineblauw (hero, titels, hoofdtekst) */
+  --color-black: #000000;     /* Zwart (voor subtiele accenten/diepte) */
+  --color-gold: #FCA311;      /* Goudgeel (actieknoppen, badges, focus) */
+  --color-gold-hover: #E08E00;/* Iets donkerder goud voor hover-effecten */
+  --color-border: #E5E5E5;    /* Lichtgrijze randen */
+  --text-main: #14213D;
+  --text-muted: #5A6478;
+  --radius-card: 16px;
+  --radius-input: 12px;
+  --shadow-card: 0 4px 16px rgba(20, 33, 61, 0.08);
 }
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
 
 body {
-  background: linear-gradient(180deg, #e8eef5 0%, #f1f5f9 100%);
-  color: #0f172a;
-  font-family: system-ui, -apple-system, sans-serif;
-  background-color: #f4f6f8;
-  color: #1e293b;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
   line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
 
+a {
+  color: var(--color-navy);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--color-gold-hover);
+  text-decoration: underline;
+}
+
+/* =========================================
+   Layout & Container
+   ========================================= */
 .container {
-  max-width: 720px;
+  max-width: 680px;
   margin: 0 auto;
-  padding: 20px 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
+  padding: 0 16px 60px;
 }
 
-/* Algemene kaart-stijl die we voor alle secties kunnen hergebruiken */
-.card {
-  background: #ffffff;
-  border: 1px solid rgba(15, 23, 42, 0.06);
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
-  border-radius: 16px;
-  padding: 24px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-}
-
-/* Blok 1: Hero */
+/* =========================================
+   Hero Banner
+   ========================================= */
 .hero {
+  background: linear-gradient(135deg, var(--color-black) 0%, var(--color-navy) 100%);
+  color: #FFFFFF;
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-}
-
-.avatar {
-  width: 96px;
-  height: 96px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid #e2e8f0;
+  padding: 40px 20px 36px;
+  border-radius: 0 0 24px 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
 }
 
 .hero h1 {
-  font-size: 1.4rem;
+  margin: 0 0 8px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
-.bio {
+.hero p {
+  margin: 0 auto;
+  max-width: 480px;
+  color: var(--color-border);
   font-size: 0.95rem;
-  color: #475569;
-  max-width: 460px;
 }
 
 .social-links {
   display: flex;
-  gap: 10px;
-  margin-top: 4px;
-}
-
-.btn {
-  display: inline-block;
-  text-decoration: none;
-  font-weight: 600;
-  border-radius: 10px;
-  padding: 10px 18px;
-  transition: opacity 0.2s ease;
-}
-
-.btn:hover {
-  opacity: 0.88;
-}
-
-.btn-icon {
-  display: inline-flex;
-  align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background: #0f172a;
-  color: #ffffff;
-  transition: transform 0.15s ease, opacity 0.2s ease;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
 }
 
-.btn-icon:hover {
-  transform: translateY(-2px);
-  opacity: 0.9;
+.social-links a {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: var(--color-gold);
+  border: 1px solid var(--color-gold);
+  color: var(--color-navy);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
 
-.btn-kofi {
-  background: #ff5e5b;
-  color: #ffffff;
-  width: 100%;
-  max-width: 320px;
-  margin-top: 4px;
+.social-links a:hover {
+  background-color: var(--color-gold-hover);
+  border-color: var(--color-gold-hover);
+  color: var(--color-black);
+  transform: translateY(-1px);
+  text-decoration: none;
 }
 
-/* Blok 2: Zoekbalk */
+/* =========================================
+   Cards (Algemeen)
+   ========================================= */
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-card);
+}
+
 .card h2 {
-  font-size: 1.15rem;
-  margin-bottom: 4px;
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--color-navy);
 }
 
-.section-sub {
-  font-size: 0.88rem;
-  color: #64748b;
-  margin-bottom: 14px;
+.card-subtitle {
+  margin: 0 0 16px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
 }
 
+/* =========================================
+   Blok 1: Zoekvak & Resultaat
+   ========================================= */
 #station-search {
   width: 100%;
-  box-sizing: border-box;
-}
-
-.search-box input {
-  width: 100%;
-  padding: 12px 16px;
-  font-size: 1rem;
-  border: 2px solid #e2e8f0;
-  border-radius: 12px;
-  outline: none;
-  transition: border-color 0.2s ease;
-}
-
-.search-box input:focus {
-  border-color: #0f172a;
-}
-
-
-.search-result {
-  margin-top: 14px;
+  max-width: 100%;
+  display: block;
   padding: 14px 16px;
-  border-radius: 12px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+  font-size: 1rem;
+  color: var(--color-navy);
+  background-color: var(--bg-page);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-input);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.search-result.hidden {
+#station-search::placeholder {
+  color: #7A8294;
+}
+
+#station-search:focus {
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 3px rgba(252, 163, 17, 0.25);
+  background-color: #FFFFFF;
+}
+
+#search-result {
+  margin-top: 16px;
+  padding: 16px;
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-input);
+}
+
+#search-result.hidden {
   display: none;
 }
 
 .result-title {
+  font-size: 1.15rem;
   font-weight: 700;
-  font-size: 1.05rem;
+  color: var(--color-navy);
   margin-bottom: 4px;
 }
 
 .result-meta {
-  font-size: 0.92rem;
-  color: #334155;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
 }
 
 .result-badge {
   display: inline-block;
-  margin-top: 6px;
-  padding: 4px 10px;
+  padding: 4px 12px;
   border-radius: 999px;
-  font-size: 0.82rem;
-  font-weight: 600;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 8px;
 }
 
 .badge-ranked {
-  background: #dcfce7;
-  color: #166534;
+  background-color: var(--color-gold);
+  color: var(--color-navy);
 }
 
 .badge-pending {
-  background: #fef3c7;
-  color: #92400e;
+  background-color: var(--color-border);
+  color: var(--color-navy);
 }
 
 .result-link {
-  display: inline-block;
-  margin-top: 8px;
   font-size: 0.9rem;
-  font-weight: 600;
-  color: #0f172a;
-  text-decoration: none;
+  margin-top: 4px;
 }
 
-.result-link:hover {
-  text-decoration: underline;
-}
-
-/* Blok 3: Tabs, Kaart & Ranking */
+/* =========================================
+   Blok 2: Kaart & Ranking Tabs
+   ========================================= */
 .tabs {
   display: flex;
   gap: 8px;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
+  background-color: var(--bg-page);
+  padding: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
 }
 
 .tab-btn {
   flex: 1;
-  padding: 10px;
-  border: 2px solid #e2e8f0;
-  border-radius: 10px;
-  background: #f8fafc;
-  color: #334155;
-  font-weight: 600;
+  padding: 10px 12px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
   font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  color: var(--color-navy);
 }
 
 .tab-btn.active {
-  background: #0f172a;
-  color: #ffffff;
-  border-color: #0f172a;
+  background-color: var(--color-navy);
+  color: var(--color-gold);
+  box-shadow: 0 2px 6px rgba(20, 33, 61, 0.2);
 }
 
 .tab-content {
@@ -228,28 +254,37 @@ body {
 
 #stations-map {
   width: 100%;
-  height: 360px;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
+  height: 380px;
+  border-radius: var(--radius-input);
+  border: 1px solid var(--color-border);
   z-index: 1;
 }
 
-.ranking-list {
+/* Ranking Lijst */
+#ranking-list {
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  margin: 0;
+  padding: 0;
+  max-height: 420px;
+  overflow-y: auto;
 }
 
 .ranking-item {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 12px 14px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  gap: 10px;
+  align-items: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color 0.15s ease;
+}
+
+.ranking-item:last-child {
+  border-bottom: none;
+}
+
+.ranking-item:hover {
+  background-color: var(--bg-page);
+  border-radius: 8px;
 }
 
 .ranking-left {
@@ -259,28 +294,38 @@ body {
 }
 
 .ranking-pos {
-  font-weight: 800;
-  color: #0f172a;
-  min-width: 28px;
+  min-width: 34px;
+  font-weight: 700;
+  color: var(--color-gold-hover);
+  font-size: 0.95rem;
 }
 
 .ranking-name {
   font-weight: 600;
-  color: #1e293b;
+  color: var(--color-navy);
+  font-size: 0.95rem;
+}
+
+.ranking-links {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 2px;
 }
 
 .ranking-score {
   font-weight: 700;
-  background: #dcfce7;
-  color: #166534;
+  color: var(--color-navy);
+  background-color: rgba(252, 163, 17, 0.2);
   padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 0.85rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
   white-space: nowrap;
 }
 
-/* Blok 5: Mijn gear */
-.gear-grid {
+/* =========================================
+   Blok 3: Mijn Gear (2x2 Raster)
+   ========================================= */
+#gear-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 12px;
@@ -291,37 +336,75 @@ body {
   flex-direction: column;
   justify-content: space-between;
   padding: 16px;
-  border-radius: 12px;
-  background: #f8fafc;
-  border: 1px solid #e2e8f0;
+  background-color: var(--bg-page);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-input);
   text-decoration: none;
-  color: #1e293b;
-  transition: transform 0.15s ease, border-color 0.2s ease;
+  color: var(--color-navy);
+  transition: all 0.2s ease;
 }
 
 .gear-card:hover {
+  text-decoration: none;
+  border-color: var(--color-gold);
+  background-color: #FFFFFF;
   transform: translateY(-2px);
-  border-color: #0f172a;
+  box-shadow: 0 6px 14px rgba(20, 33, 61, 0.1);
 }
 
 .gear-category {
-  font-size: 0.78rem;
-  font-weight: 700;
+  font-size: 0.75rem;
   text-transform: uppercase;
-  color: #64748b;
+  letter-spacing: 0.05em;
+  color: var(--color-gold-hover);
+  font-weight: 700;
   margin-bottom: 4px;
 }
 
 .gear-name {
+  font-size: 1rem;
   font-weight: 700;
-  font-size: 0.98rem;
-  color: #0f172a;
-  margin-bottom: 10px;
+  color: var(--color-navy);
+  margin-bottom: 12px;
 }
 
 .gear-cta {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: #334155;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--color-navy);
 }
 
+/* =========================================
+   Footer
+   ========================================= */
+footer {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-top: 24px;
+}
+
+/* =========================================
+   Mobiel (schermen kleiner dan 480px)
+   ========================================= */
+@media (max-width: 480px) {
+  .hero {
+    padding: 32px 16px 28px;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  #gear-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #stations-map {
+    height: 320px;
+  }
+}
