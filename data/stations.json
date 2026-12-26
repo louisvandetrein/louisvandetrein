@@ -1,0 +1,658 @@
+[
+  {
+    "naam": "BXL Airport Zaventem",
+    "score": 35,
+    "lat": 50.897112,
+    "lng": 4.484191,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7681311447984393505",
+    "instagram": "https://www.instagram.com/p/Dc0_4kIsGMk/"
+  },
+  {
+    "naam": "Brussel-Centraal",
+    "score": 34,
+    "lat": 50.845626,
+    "lng": 4.357096,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7668614885420305696",
+    "instagram": "https://www.instagram.com/p/DbdCnbOsIWm/"
+  },
+  {
+    "naam": "Leuven",
+    "score": 34,
+    "lat": 50.882061,
+    "lng": 4.715118,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7632058671224147232",
+    "instagram": "https://www.instagram.com/p/DXemKK5jPhz/"
+  },
+  {
+    "naam": "Luik-Guillemins",
+    "score": 34,
+    "lat": 50.624583,
+    "lng": 5.566633,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7626684011946970401",
+    "instagram": "https://www.instagram.com/p/DXVDJEJjLlR/"
+  },
+  {
+    "naam": "Bergen",
+    "score": 33.5,
+    "lat": 50.454171,
+    "lng": 3.94197,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7621595676899560737",
+    "instagram": "https://www.instagram.com/p/DW4YqefDOp7/"
+  },
+  {
+    "naam": "Brugge",
+    "score": 33,
+    "lat": 51.197696,
+    "lng": 3.216953,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7642798219532963105",
+    "instagram": "https://www.instagram.com/p/DYpwSVSsKeF/"
+  },
+  {
+    "naam": "Sint-Niklaas",
+    "score": 32,
+    "lat": 51.171753,
+    "lng": 4.14425,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7682891281902669088",
+    "instagram": "https://www.instagram.com/p/Dc_9e7AMBeM/"
+  },
+  {
+    "naam": "Oostende",
+    "score": 31,
+    "lat": 51.229128,
+    "lng": 2.925856,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7659314947272363296",
+    "instagram": "https://www.instagram.com/p/Dacm3DtM-iu/"
+  },
+  {
+    "naam": "Hasselt",
+    "score": 30,
+    "lat": 50.930944,
+    "lng": 5.328034,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7655683611676429600",
+    "instagram": ""
+  },
+  {
+    "naam": "Aalst",
+    "score": 29,
+    "lat": 50.94269,
+    "lng": 4.03918,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7636076169581972769",
+    "instagram": "https://www.instagram.com/p/DX7l42rszol/"
+  },
+  {
+    "naam": "Roeselare",
+    "score": 29,
+    "lat": 50.949067,
+    "lng": 3.130393,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7648356066371046688",
+    "instagram": "https://www.instagram.com/p/DZUFMMLM72i/"
+  },
+  {
+    "naam": "Aarschot",
+    "score": 27,
+    "lat": 50.98441,
+    "lng": 4.824083,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7652701581200133408",
+    "instagram": "https://www.instagram.com/p/DZunI5ts9jF/"
+  },
+  {
+    "naam": "Deinze",
+    "score": 26,
+    "lat": 50.978149,
+    "lng": 3.535032,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7629355352353410337",
+    "instagram": "https://www.instagram.com/p/DXMrXsnjPKm/"
+  },
+  {
+    "naam": "Lokeren",
+    "score": 26,
+    "lat": 51.107227,
+    "lng": 3.985306,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7633133557841546528",
+    "instagram": "https://www.instagram.com/p/DXm8moYjAAs/"
+  },
+  {
+    "naam": "Gembloers",
+    "score": 25,
+    "lat": 50.570295,
+    "lng": 4.691146,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7651992961701448993",
+    "instagram": ""
+  },
+  {
+    "naam": "s-Gravenbrakel",
+    "score": 25,
+    "lat": 50.605778,
+    "lng": 4.138145,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7711403119996833057",
+    "instagram": "https://www.instagram.com/p/DgGFEsvMCFU/"
+  },
+  {
+    "naam": "Genk",
+    "score": 25,
+    "lat": 50.967111,
+    "lng": 5.496181,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7722901259937795361",
+    "instagram": "https://www.instagram.com/p/DhVlhSStKnd/"
+  },
+  {
+    "naam": "Kortrijk",
+    "score": 24.5,
+    "lat": 50.824687,
+    "lng": 3.264329,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7620825223016860961",
+    "instagram": "https://www.instagram.com/p/DWyDhTyDIxV/"
+  },
+  {
+    "naam": "Blankenberge",
+    "score": 24,
+    "lat": 51.312661,
+    "lng": 3.133615,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7629091393587203361",
+    "instagram": "https://www.instagram.com/p/DXJqyCAjCW2/"
+  },
+  {
+    "naam": "Oudenaarde",
+    "score": 24,
+    "lat": 50.850248,
+    "lng": 3.60085,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7660551461490691361",
+    "instagram": "https://www.instagram.com/p/DalDr4TM7Lm/"
+  },
+  {
+    "naam": "Wetteren",
+    "score": 24,
+    "lat": 51.001821,
+    "lng": 3.882319,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7656094383527251232",
+    "instagram": "https://www.instagram.com/p/DaGSDPcsOF7/"
+  },
+  {
+    "naam": "Torhout",
+    "score": 23,
+    "lat": 51.064897,
+    "lng": 3.105509,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7699519286435499297",
+    "instagram": "https://www.instagram.com/p/DezVvU9MKwu/"
+  },
+  {
+    "naam": "Aalter",
+    "score": 22,
+    "lat": 51.092281,
+    "lng": 3.44954,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7686766027195141408",
+    "instagram": ""
+  },
+  {
+    "naam": "Doornik",
+    "score": 22,
+    "lat": 50.612909,
+    "lng": 3.396666,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7663129580223352096",
+    "instagram": "https://www.instagram.com/p/Da3X_DDM7K_/"
+  },
+  {
+    "naam": "Geraardsbergen",
+    "score": 22,
+    "lat": 50.770491,
+    "lng": 3.87234,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7701026938013420832",
+    "instagram": "https://www.instagram.com/p/De9zTTdMH_8/"
+  },
+  {
+    "naam": "Dendermonde",
+    "score": 21,
+    "lat": 51.023339,
+    "lng": 4.101376,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7661980573673540897",
+    "instagram": "https://www.instagram.com/p/Dau3YhzsPh8/"
+  },
+  {
+    "naam": "Lede",
+    "score": 21,
+    "lat": 50.970631,
+    "lng": 3.985556,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7677600670928751905",
+    "instagram": "https://www.instagram.com/p/DcbPw_0MvFP/"
+  },
+  {
+    "naam": "Koksijde",
+    "score": 21,
+    "lat": 51.079138,
+    "lng": 2.653021,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7721788050400906535",
+    "instagram": "https://www.instagram.com/p/DhN3Gm5IEzk/"
+  },
+  {
+    "naam": "Zottegem",
+    "score": 20.5,
+    "lat": 50.868815,
+    "lng": 3.814123,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7715131163236371751",
+    "instagram": "https://www.instagram.com/p/Dgfq2CFtuaZ/"
+  },
+  {
+    "naam": "Ingelmunster",
+    "score": 20,
+    "lat": 50.913867,
+    "lng": 3.255745,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7624168406228438305",
+    "instagram": "https://www.instagram.com/p/DXTndyVjMfX/"
+  },
+  {
+    "naam": "Ans",
+    "score": 19,
+    "lat": 50.661433,
+    "lng": 5.509793,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7646804142853328161",
+    "instagram": ""
+  },
+  {
+    "naam": "Ronse",
+    "score": 19,
+    "lat": 50.742341,
+    "lng": 3.60178,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7654184873913011489",
+    "instagram": ""
+  },
+  {
+    "naam": "Noorderkempen",
+    "score": 19,
+    "lat": 51.357275,
+    "lng": 4.632718,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7720318061751848225",
+    "instagram": "https://www.instagram.com/p/DhDqOjFsC0R/"
+  },
+  {
+    "naam": "Lier",
+    "score": 18.5,
+    "lat": 51.135964,
+    "lng": 4.562198,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7654532252482784544",
+    "instagram": "https://www.instagram.com/p/DZ7_8hYsE2l/"
+  },
+  {
+    "naam": "Herzeeuw",
+    "score": 18,
+    "lat": 50.713891,
+    "lng": 3.24605,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7641477669938400545",
+    "instagram": "https://www.instagram.com/p/DYeZK-xM-1E/"
+  },
+  {
+    "naam": "Wezet",
+    "score": 18,
+    "lat": 50.737773,
+    "lng": 5.692396,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7704714038734818593",
+    "instagram": "https://www.instagram.com/p/DfXY2W5sZdU/"
+  },
+  {
+    "naam": "Zedelgem",
+    "score": 18,
+    "lat": 51.126554,
+    "lng": 3.163689,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7659805647143259424",
+    "instagram": ""
+  },
+  {
+    "naam": "Knokke",
+    "score": 17.5,
+    "lat": 51.34009,
+    "lng": 3.285442,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7630100886945123616",
+    "instagram": "https://www.instagram.com/p/DXRxNN6jA1q/"
+  },
+  {
+    "naam": "Harelbeke",
+    "score": 17,
+    "lat": 50.856208,
+    "lng": 3.314272,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7623756406352612641",
+    "instagram": "https://www.instagram.com/p/DXSSs8hDMJY/"
+  },
+  {
+    "naam": "Izegem",
+    "score": 17,
+    "lat": 50.920998,
+    "lng": 3.214684,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7628239991579118880",
+    "instagram": ""
+  },
+  {
+    "naam": "Moeskroen",
+    "score": 17,
+    "lat": 50.740191,
+    "lng": 3.227414,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7627527458144701728",
+    "instagram": ""
+  },
+  {
+    "naam": "Veurne",
+    "score": 17,
+    "lat": 51.073901,
+    "lng": 2.670026,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7712533562888621351",
+    "instagram": "https://www.instagram.com/p/DgNplSQoT-H/"
+  },
+  {
+    "naam": "Ieper",
+    "score": 16,
+    "lat": 50.847956,
+    "lng": 2.876655,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7639420764562787616",
+    "instagram": "https://www.instagram.com/p/DYSWkUlMN5B/"
+  },
+  {
+    "naam": "Rochefort-Jemelle",
+    "score": 16,
+    "lat": 50.159979,
+    "lng": 5.267024,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7637123153642261793",
+    "instagram": "https://www.instagram.com/p/DYKV2rHsn92/"
+  },
+  {
+    "naam": "Tielt",
+    "score": 16,
+    "lat": 50.990443,
+    "lng": 3.329133,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7672051061481426209",
+    "instagram": "https://www.instagram.com/p/Db0vUZMsOTq/"
+  },
+  {
+    "naam": "Virton",
+    "score": 16,
+    "lat": 49.560643,
+    "lng": 5.51949,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7685496590680788256",
+    "instagram": "https://www.instagram.com/p/DdSCPYqM7g8/"
+  },
+  {
+    "naam": "Weerde",
+    "score": 16,
+    "lat": 50.977546,
+    "lng": 4.470962,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7693228282858179872",
+    "instagram": "https://www.instagram.com/p/DeH3s13M2Ty/"
+  },
+  {
+    "naam": "Lichtervelde",
+    "score": 15,
+    "lat": 51.02514,
+    "lng": 3.127399,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7662760755636276512",
+    "instagram": "https://www.instagram.com/p/Da0VbhNMLdp/"
+  },
+  {
+    "naam": "Menen",
+    "score": 15,
+    "lat": 50.799334,
+    "lng": 3.113852,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7665689168647048451",
+    "instagram": "https://www.instagram.com/p/DbImD8jsBf5/"
+  },
+  {
+    "naam": "Poperinge",
+    "score": 15,
+    "lat": 50.854567,
+    "lng": 2.736011,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7689161071944420641",
+    "instagram": "https://www.instagram.com/p/DdrdwRyMkd3/"
+  },
+  {
+    "naam": "Waregem",
+    "score": 15,
+    "lat": 50.891675,
+    "lng": 3.424612,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7625314535360023841",
+    "instagram": "https://www.instagram.com/p/DXqmDaLjOHI/"
+  },
+  {
+    "naam": "Boortmeerbeek",
+    "score": 14,
+    "lat": 50.981972,
+    "lng": 4.57357,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7702201860303719713",
+    "instagram": "https://www.instagram.com/p/DfF7YJxssr_/"
+  },
+  {
+    "naam": "Drongen",
+    "score": 14,
+    "lat": 51.047293,
+    "lng": 3.655273,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7657816722333764897",
+    "instagram": ""
+  },
+  {
+    "naam": "Eeklo",
+    "score": 14,
+    "lat": 51.180895,
+    "lng": 3.575019,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7680221208616520982",
+    "instagram": ""
+  },
+  {
+    "naam": "Duinbergen",
+    "score": 13,
+    "lat": 51.338435,
+    "lng": 3.263474,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7707318376019905825",
+    "instagram": "https://www.instagram.com/p/DfpdlSlMk0y/"
+  },
+  {
+    "naam": "Gavere-Asper",
+    "score": 13,
+    "lat": 50.929089,
+    "lng": 3.640159,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7651609060378234144",
+    "instagram": "https://www.instagram.com/p/DZiFWtMMIz8/"
+  },
+  {
+    "naam": "Wevelgem",
+    "score": 13,
+    "lat": 50.811177,
+    "lng": 3.182779,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7625660967573097760",
+    "instagram": "https://www.instagram.com/p/DXUi3aQjNN1/"
+  },
+  {
+    "naam": "Wijgmaal",
+    "score": 13,
+    "lat": 50.922699,
+    "lng": 4.701903,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7667232740630187286",
+    "instagram": "https://www.instagram.com/p/DbTiQISsjFN/"
+  },
+  {
+    "naam": "Zeebrugge-Strand",
+    "score": 13,
+    "lat": 51.33027,
+    "lng": 3.184191,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7706212072253574432",
+    "instagram": "https://www.instagram.com/p/Dfh6XxiMUK8/"
+  },
+  {
+    "naam": "Péruwelz",
+    "score": 13,
+    "lat": 50.513726,
+    "lng": 3.591831,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7719184806851956001",
+    "instagram": "https://www.instagram.com/p/Dg7zA3-oZMT/"
+  },
+  {
+    "naam": "Flémalle-Haute",
+    "score": 12,
+    "lat": 50.594503,
+    "lng": 5.456485,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7691734403298364705",
+    "instagram": ""
+  },
+  {
+    "naam": "Haren-Zuid",
+    "score": 12,
+    "lat": 50.890183,
+    "lng": 4.417347,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7641974870754020640",
+    "instagram": "https://www.instagram.com/p/DYkDA97Mi39/"
+  },
+  {
+    "naam": "Melkouwen",
+    "score": 12,
+    "lat": 51.094926,
+    "lng": 4.671502,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7636817061280369953",
+    "instagram": ""
+  },
+  {
+    "naam": "Vichte",
+    "score": 12,
+    "lat": 50.833691,
+    "lng": 3.39183,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7627155150397918496",
+    "instagram": "https://www.instagram.com/p/DW98EEvjEDH/"
+  },
+  {
+    "naam": "Eppegem",
+    "score": 11,
+    "lat": 50.95869,
+    "lng": 4.457498,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7688027901115059488",
+    "instagram": "https://www.instagram.com/p/DdjoY8gM5OY/"
+  },
+  {
+    "naam": "Binche",
+    "score": 10,
+    "lat": 50.408938,
+    "lng": 4.17292,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7694726966867545377",
+    "instagram": "https://www.instagram.com/p/DeSLhy0sZ-f/"
+  },
+  {
+    "naam": "Bissegem",
+    "score": 10,
+    "lat": 50.826131,
+    "lng": 3.225219,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7622360198052695328",
+    "instagram": "https://www.instagram.com/p/DXRBBIJDDoL/"
+  },
+  {
+    "naam": "Brugge-Sint-Pieters",
+    "score": 10,
+    "lat": 51.22279,
+    "lng": 3.201612,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7698389830861950240",
+    "instagram": "https://www.instagram.com/p/DerpgDCsSdK/"
+  },
+  {
+    "naam": "Eke-Nazareth",
+    "score": 10,
+    "lat": 50.960789,
+    "lng": 3.627844,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7647550242908310817",
+    "instagram": "https://www.instagram.com/p/DZKvcqHMxEi/"
+  },
+  {
+    "naam": "Hever",
+    "score": 10,
+    "lat": 50.997788,
+    "lng": 4.537813,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7683944100931947809",
+    "instagram": "https://www.instagram.com/p/DdHRXdFs8Mt/"
+  },
+  {
+    "naam": "Temse",
+    "score": 10,
+    "lat": 51.12609,
+    "lng": 4.221344,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7664591241446837536",
+    "instagram": "https://www.instagram.com/p/DbA-gr-sz8I/"
+  },
+  {
+    "naam": "Zeebrugge-Dorp",
+    "score": 10,
+    "lat": 51.326546,
+    "lng": 3.195089,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7706212072253574432",
+    "instagram": "https://www.instagram.com/p/Dfh6XxiMUK8/"
+  },
+  {
+    "naam": "Aalst-Kerrebroek",
+    "score": 8,
+    "lat": 50.948319,
+    "lng": 4.024855,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7650477410596424992",
+    "instagram": "https://www.instagram.com/p/DZg-8uPsSkl/"
+  },
+  {
+    "naam": "Aarsele",
+    "score": 8,
+    "lat": 50.98462,
+    "lng": 3.418516,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7666082578633329942",
+    "instagram": "https://www.instagram.com/p/DbLU3Yssmll/"
+  },
+  {
+    "naam": "Erpe-Mere",
+    "score": 8,
+    "lat": 50.930248,
+    "lng": 3.964434,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7646085487232355616",
+    "instagram": ""
+  },
+  {
+    "naam": "Gentbrugge",
+    "score": 8,
+    "lat": 51.038783,
+    "lng": 3.756114,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7716623236250815783",
+    "instagram": "https://www.instagram.com/p/DgqBtHEt8WJ/"
+  },
+  {
+    "naam": "Bambrugge",
+    "score": 7,
+    "lat": 50.913767,
+    "lng": 3.93577,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7636425787851214113",
+    "instagram": "https://www.instagram.com/p/DX9wtrdsJwA/"
+  },
+  {
+    "naam": "Burst",
+    "score": 7,
+    "lat": 50.907169,
+    "lng": 3.921267,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7635741014757608737",
+    "instagram": "https://www.instagram.com/p/DX7l42rszol/"
+  },
+  {
+    "naam": "Hofstade",
+    "score": 7,
+    "lat": 50.988528,
+    "lng": 4.498552,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7678708632371858721",
+    "instagram": "https://www.instagram.com/p/Dci8HM6MLrH/"
+  },
+  {
+    "naam": "Muizen",
+    "score": 7,
+    "lat": 51.008315,
+    "lng": 4.513872,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7670526817199000864",
+    "instagram": "https://www.instagram.com/p/DbsKzioMG8j/"
+  },
+  {
+    "naam": "Vijfhuizen",
+    "score": 7,
+    "lat": 50.986409,
+    "lng": 3.994819,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7641610566083022113",
+    "instagram": "https://www.instagram.com/p/DYhrxnJsvHp/"
+  },
+  {
+    "naam": "Hourpes",
+    "score": 1,
+    "lat": 50.364666,
+    "lng": 4.308587,
+    "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7714036204563418401",
+    "instagram": "https://www.instagram.com/p/DgYBVgtoDIP/"
+  }
+]
