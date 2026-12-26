@@ -3,13 +3,13 @@
    (Black and Gold Elegance)
    ========================================= */
 :root {
-  --bg-page: #F2F2F2;         /* Zacht lichtgrijs (afgeleid van #E5E5E5) */
-  --bg-card: #FFFFFF;         /* Witte kaarten */
-  --color-navy: #14213D;      /* Diep marineblauw (hero, titels, hoofdtekst) */
-  --color-black: #000000;     /* Zwart (voor subtiele accenten/diepte) */
-  --color-gold: #FCA311;      /* Goudgeel (actieknoppen, badges, focus) */
-  --color-gold-hover: #E08E00;/* Iets donkerder goud voor hover-effecten */
-  --color-border: #E5E5E5;    /* Lichtgrijze randen */
+  --bg-page: #F2F2F2;
+  --bg-card: #FFFFFF;
+  --color-navy: #14213D;
+  --color-black: #000000;
+  --color-gold: #FCA311;
+  --color-gold-hover: #E08E00;
+  --color-border: #E5E5E5;
   --text-main: #14213D;
   --text-muted: #5A6478;
   --radius-card: 16px;
@@ -49,75 +49,7 @@ a:hover {
 .container {
   max-width: 680px;
   margin: 0 auto;
-  padding: 0 16px 60px;
-}
-
-/* =========================================
-   Hero Banner
-   ========================================= */
-.hero {
-  background: linear-gradient(135deg, var(--color-black) 0%, var(--color-navy) 100%);
-  color: #FFFFFF;
-  text-align: center;
-  padding: 40px 20px 36px;
-  border-radius: 0 0 24px 24px;
-  margin-bottom: 24px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
-}
-
-.hero img,
-.profile-pic {
-  width: 110px;
-  height: 110px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--color-gold);
-  margin: 0 auto 14px;
-  display: block;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-}
-
-.hero h1 {
-  margin: 0 0 8px;
-  font-size: 1.8rem;
-  font-weight: 700;
-  letter-spacing: -0.02em;
-}
-
-.hero p {
-  margin: 0 auto;
-  max-width: 480px;
-  color: var(--color-border);
-  font-size: 0.95rem;
-}
-
-.social-links {
-  display: flex;
-  justify-content: center;
-  gap: 12px;
-  margin-top: 20px;
-  flex-wrap: wrap;
-}
-
-.social-links a {
-  display: inline-block;
-  padding: 8px 18px;
-  background-color: var(--color-gold);
-  border: 1px solid var(--color-gold);
-  color: var(--color-navy);
-  border-radius: 999px;
-  font-size: 0.9rem;
-  font-weight: 700;
-  text-decoration: none;
-  transition: all 0.2s ease;
-}
-
-.social-links a:hover {
-  background-color: var(--color-gold-hover);
-  border-color: var(--color-gold-hover);
-  color: var(--color-black);
-  transform: translateY(-1px);
-  text-decoration: none;
+  padding: 16px 16px 80px;
 }
 
 /* =========================================
@@ -133,20 +65,111 @@ a:hover {
 }
 
 .card h2 {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   font-size: 1.25rem;
   color: var(--color-navy);
 }
 
-.card-subtitle {
+.section-sub {
   margin: 0 0 16px;
   font-size: 0.9rem;
   color: var(--text-muted);
 }
 
 /* =========================================
-   Blok 1: Zoekvak & Resultaat
+   BLOK 1: Hero Card
    ========================================= */
+#hero-section,
+.card.hero {
+  background: linear-gradient(135deg, var(--color-black) 0%, var(--color-navy) 100%);
+  border: none;
+  color: #FFFFFF;
+  text-align: center;
+  padding: 36px 24px 32px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-gold);
+  margin: 0 auto 14px;
+  display: block;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  letter-spacing: -0.02em;
+}
+
+.bio {
+  margin: 0 auto;
+  max-width: 460px;
+  color: var(--color-border);
+  font-size: 0.95rem;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin: 22px 0 18px;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-icon:hover {
+  background-color: var(--color-gold-hover);
+  color: var(--color-black);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.btn-kofi {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 10px 20px;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid var(--color-gold);
+  color: var(--color-gold);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-kofi:hover {
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   BLOK 2: Station Zoeken
+   ========================================= */
+.search-box {
+  width: 100%;
+}
+
 #station-search {
   width: 100%;
   max-width: 100%;
@@ -171,15 +194,16 @@ a:hover {
   background-color: #FFFFFF;
 }
 
-#search-result {
+.search-result {
   margin-top: 16px;
   padding: 16px;
   background-color: var(--bg-page);
   border: 1px solid var(--color-border);
+  border-left: 4px solid var(--color-gold);
   border-radius: var(--radius-input);
 }
 
-#search-result.hidden {
+.search-result.hidden {
   display: none;
 }
 
@@ -215,13 +239,8 @@ a:hover {
   color: var(--color-navy);
 }
 
-.result-link {
-  font-size: 0.9rem;
-  margin-top: 4px;
-}
-
 /* =========================================
-   Blok 2: Kaart & Ranking Tabs
+   BLOK 3: Kaart & Ranking Tabs
    ========================================= */
 .tabs {
   display: flex;
@@ -273,6 +292,7 @@ a:hover {
 }
 
 /* Ranking Lijst */
+.ranking-list,
 #ranking-list {
   list-style: none;
   margin: 0;
@@ -335,8 +355,9 @@ a:hover {
 }
 
 /* =========================================
-   Blok 3: Mijn Gear (2x2 Raster)
+   BLOK 5: Mijn Gear (2x2 Raster)
    ========================================= */
+.gear-grid,
 #gear-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -387,21 +408,12 @@ a:hover {
 }
 
 /* =========================================
-   Footer
-   ========================================= */
-footer {
-  text-align: center;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-  margin-top: 24px;
-}
-
-/* =========================================
    Mobiel (schermen kleiner dan 480px)
    ========================================= */
 @media (max-width: 480px) {
-  .hero {
-    padding: 32px 16px 28px;
+  #hero-section,
+  .card.hero {
+    padding: 28px 16px 26px;
   }
 
   .hero h1 {
@@ -412,6 +424,7 @@ footer {
     padding: 18px;
   }
 
+  .gear-grid,
   #gear-grid {
     grid-template-columns: 1fr;
   }
