@@ -5,6 +5,7 @@ CSS
   padding: 0;
 }
 
+
 body {
   background: linear-gradient(180deg, #e8eef5 0%, #f1f5f9 100%);
   color: #0f172a;
@@ -116,6 +117,11 @@ body {
   margin-bottom: 14px;
 }
 
+#station-search {
+  width: 100%;
+  box-sizing: border-box;
+}
+
 .search-box input {
   width: 100%;
   padding: 12px 16px;
@@ -129,6 +135,7 @@ body {
 .search-box input:focus {
   border-color: #0f172a;
 }
+
 
 .search-result {
   margin-top: 14px;
