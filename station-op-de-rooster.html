@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Station op de rooster | Louis van de trein</title>
+  <meta name="description" content="Bekijk de interactieve kaart van België, zoek jouw station en check de volledige ranking uit Station op de rooster.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Station op de rooster | Louis van de trein">
+  <meta property="og:description" content="Check waar jouw favoriete Belgische station staat in de ranking en bekijk de video.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.louisvandetrein.be/station-op-de-rooster.html">
+  <meta property="og:image" content="https://www.louisvandetrein.be/profiel.jpg">
+
+  <!-- Leaflet CSS (voor de interactieve kaart) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+
+  <!-- Gedeelde navigatiebalk -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Hoofdnavigatie">
+      <a href="index.html" class="nav-brand">@louisvandetrein</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="station-op-de-rooster.html" class="active">Stations</a></li>
+        <li><a href="spoor-van-beleving.html">Uitstappen</a></li>
+        <li><a href="wie-ben-ik.html">Over mij</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Pagina-intro -->
+    <section class="page-intro">
+      <h1>Station op de rooster</h1>
+      <p class="subtitle">
+        Elk bezocht Belgisch station eerlijk beoordeeld op 35 punten. Zoek jouw station of klik rond op de kaart!
+      </p>
+    </section>
+
+    <!-- Tweecoloms-layout op desktop: grote sticky kaart links, zoeken & ranking rechts -->
+    <section class="stations-layout">
+
+      <!-- Linkerkolom (op desktop): Interactieve kaart -->
+      <div class="map-column">
+        <div id="stations-map"></div>
+      </div>
+
+      <!-- Rechterkolom (op desktop): Zoekbalk, resultaat & ranking -->
+      <div class="list-column">
+
+        <!-- Zoekvak (gekoppeld aan script.js) -->
+        <div class="search-box">
+          <input type="text" id="station-search" list="stations-datalist" placeholder="Typ een station (bv. Kortrijk, Gent...)" aria-label="Zoek een station">
+          <datalist id="stations-datalist"></datalist>
+          <div id="search-result" class="hidden"></div>
+        </div>
+
+        <!-- Korte Ko-fi callout -->
+        <a href="https://ko-fi.com/louisvandetrein/commissions" target="_blank" rel="noopener" class="hub-card hub-card-gold" style="margin: 1rem 0;">
+          <span class="hub-icon">☕</span>
+          <div class="hub-content">
+            <h2>Staat jouw station er nog niet op?</h2>
+            <p>Geef het voorrang via Ko-fi (max. 4 aanvragen per maand).</p>
+          </div>
+          <span class="hub-arrow">→</span>
+        </a>
+
+        <!-- Rankinglijst (gevuld door script.js) -->
+        <div class="ranking-container">
+          <h2>De volledige ranking</h2>
+          <ul id="ranking-list"></ul>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Gedeelde footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Louis van de trein</p>
+    <p class="footer-links">
+      <a href="mediakit.html">Samenwerken & Mediapakket</a>
+    </p>
+  </footer>
+
+  <!-- Leaflet JS & jouw bestaande script -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+
+  <!-- GoatCounter analytics -->
+  <script data-goatcounter="https://JOUWNAAM.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+  </body>
+</html>
