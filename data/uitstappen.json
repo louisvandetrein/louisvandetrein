@@ -9,5 +9,16 @@
     "tiktok": "https://www.tiktok.com/@louisvandetrein/video/7716965028863216935",
     "instagram": "https://www.instagram.com/p/DgsZL4gIuXJ/",
     "website": "https://museumofillusions.be/"
+  },
+  {
+    "naam": "Trainworld",
+    "stad": "Schaarbeek",
+    "station": "Schaarbeek",
+    "loopafstand": "0 min (in het station)",
+    "advertentie": false,
+    "beschrijving": "Het spoorwegmuseum van de NMBS over de geschiedenis en toekomst van de trein in België.",
+    "tiktok": "",
+    "instagram": "",
+    "website": "https://trainworld.be/"
   }
 ]
